@@ -2,7 +2,7 @@ Welcome to the _AIBrain Graph_ for [MoreMountains](https://moremountains.com/) e
 
 Here's a list of useful resources to start working with the tool:
 
-* [Node Reference](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Node-Reference)
+* [Node Reference](https://github.com/thebitcave/ai-brain-graph-for-mmtools/wiki/Node-Reference)
 * [Creating Custom AI Nodes](https://github.com/thebitcave/ai-brain-graph-for-corgi/wiki/Creating-Custom-AI-Nodes)
 * [Using the AI Brain Debugger](https://github.com/thebitcave/ai-brain-graph-for-mmtools/wiki/Using-the-AI-Brain-Debugger)
 
