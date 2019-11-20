@@ -38,7 +38,7 @@ Additionally it has two output elements:
 
 If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
 
-[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_002.png|alt=transition_node]]
+[[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_002.png|alt=transition_node]]
 
 ## AI Action Nodes
 
@@ -54,7 +54,7 @@ The _Label_ field corresponds to the _AIAction Label_ attribute.
 
 If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
  
-[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_003.png|alt=action_node]]
+[[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_003.png|alt=action_node]]
 
 ## AI Decision Nodes
 
@@ -68,4 +68,4 @@ The _Label_ field corresponds to the _AIDecision Label_ attribute.
 
 If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
 
-[[https://github.com/marcosecchi/ai-brain-graph-for-corgi/blob/master/images/doc_004.png|alt=decision_node]]
+[[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_004.png|alt=decision_node]]
