@@ -4,7 +4,7 @@ The AIBrain Debugger tool lets you peek into some inner workings of an AIBrain a
 
 ## Opening the AIBrain Debugger Window
 
-[TBD]
+To open the debugger window, simply select from the Main menu _Tools > The Bit Cave > Experimental > AI Brain Debugger_
 
 ## Using the AIBrainDebuggable Component
 
