@@ -18,5 +18,18 @@ This brain works exactly like a regular brain, so you can add states and transit
 
 ## Debugging an AIBrain
 
-[TBD]
+To start debugging an debuggable AI Brain, all you have to do is to play the scene from the Unity Editor and select a gameobject with an _AIBrainDebuggable_.
+The brain is divided in three main sections:
+
+* _Brain state_
+* _Transitions_
+* _Target_
+
+### Brain State
+
+### Transitions
+
+### Target
+
+
 
