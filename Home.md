@@ -9,6 +9,6 @@ Here's a list of useful resources to start working with the tool:
 This is just a basic framework: please check the engines dedicated projects:
 
 * [AI Brain Extensions for Corgi Engine](https://github.com/thebitcave/ai-brain-extensions-for-corgi-engine)
-* [AI Brain Extensions for Corgi Engine](https://github.com/thebitcave/ai-brain-extensions-for-topdown-engine)
+* [AI Brain Extensions for TopDown Engine](https://github.com/thebitcave/ai-brain-extensions-for-topdown-engine)
 
 
