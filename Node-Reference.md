@@ -83,20 +83,26 @@ If you wish, you can rename the node by right-clicking the header and choosing _
 ## AI Brain Subgraph Nodes
 _(Available since 1.1.0)_
 
-[TBD]
+A subgraph node is a special state node, that lets you create a subgraph with all decision/action logic.
+You can create a subgraph asset and assign it to the _Subgraph_ field.
+To connect the subgraph node to the main brain graph you can use:
+* _AI State In Nodes_: that will create dynamic entry point to the subgraph node
+* _AI Transition Out Nodes_: that will create dynamic output from the subgraph node
+
+It can be set as a starting node (in this case its inner starting node will be used).
 
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_005.png|alt=subgraph_node]]
 
 ## AI State In Nodes
 _(Available since 1.1.0)_
 
-[TBD]
+This node exposes an _AI Brain State_ node inside a subgraph to the parent brain graph.
 
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_006.png|alt=state_in_node]]
 
 ## AI Transition Out Nodes
 _(Available since 1.1.0)_
 
-[TBD]
+This node exposes an _AI Transition_ node connection inside a subgraph to the parent brain graph.
 
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_007.png|alt=transition_out_node]]
