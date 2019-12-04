@@ -12,6 +12,7 @@ Additionally, when you work with Subgraph, you have access to:
 * _AI Transition Out Nodes_
 
 ## AI Brain State Nodes
+_(Available since 1.0.0)_
 
 This node represents a single state in the MMTools _AI Brain_.
 It comes with two input elements:
@@ -30,6 +31,7 @@ Each state should be given a unique name by right-clicking the header and choosi
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_001.png|alt=brain_state_node]]
 
 ## AI Transition Nodes
+_(Available since 1.0.0)_
 
 This node represents a single transition from a state in the MMTools _AI Brain_: a state can have more than one transition.
 It comes with two input elements:
@@ -47,6 +49,7 @@ If you wish, you can rename the node by right-clicking the header and choosing _
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_002.png|alt=transition_node]]
 
 ## AI Action Nodes
+_(Available since 1.0.0)_
 
 Action nodes are a graph representation of _AI Action_ components.
 
@@ -63,6 +66,7 @@ If you wish, you can rename the node by right-clicking the header and choosing _
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_003.png|alt=action_node]]
 
 ## AI Decision Nodes
+_(Available since 1.0.0)_
 
 Decision nodes are a graph representation of _AI Decision_ components.
 
@@ -77,18 +81,21 @@ If you wish, you can rename the node by right-clicking the header and choosing _
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_004.png|alt=decision_node]]
 
 ## AI Brain Subgraph Nodes
+_(Available since 1.1.0)_
 
 [TBD]
 
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_005.png|alt=subgraph_node]]
 
 ## AI State In Nodes
+_(Available since 1.1.0)_
 
 [TBD]
 
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_006.png|alt=state_in_node]]
 
 ## AI Transition Out Nodes
+_(Available since 1.1.0)_
 
 [TBD]
 
