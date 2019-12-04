@@ -5,6 +5,12 @@ The _AI Brain Graph_ comes packed with four types of nodes:
 * _AI Action Node_
 * _AI Decision Node_
 
+Additionally, when you work with Subgraph, you have access to:
+
+* _AI Brain Subgraph Nodes_
+* _AI State In Nodes_
+* _AI Transition Out Nodes_
+
 ## AI Brain State Nodes
 
 This node represents a single state in the MMTools _AI Brain_.
