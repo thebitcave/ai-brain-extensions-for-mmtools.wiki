@@ -69,3 +69,15 @@ The _Label_ field corresponds to the _AIDecision Label_ attribute.
 If you wish, you can rename the node by right-clicking the header and choosing _Rename_ but this won't affect the AI generation.
 
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_004.png|alt=decision_node]]
+
+## AI Brain Subgraph Nodes
+
+[TBD]
+
+## AI State In Nodes
+
+[TBD]
+
+## AI Transition Out Nodes
+
+[TBD]
