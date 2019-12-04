@@ -80,10 +80,16 @@ If you wish, you can rename the node by right-clicking the header and choosing _
 
 [TBD]
 
+[[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_005.png|alt=subgraph_node]]
+
 ## AI State In Nodes
 
 [TBD]
 
+[[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_006.png|alt=state_in_node]]
+
 ## AI Transition Out Nodes
 
 [TBD]
+
+[[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_007.png|alt=transition_out_node]]
