@@ -48,6 +48,8 @@ If you wish, you can rename the node by right-clicking the header and choosing _
 
 [[https://github.com/thebitcave/ai-brain-graph-for-mmtools/blob/docs/doc-images/doc_002.png|alt=transition_node]]
 
+_Note: a Transition node should always have an _AIDecision attached_
+
 ## AI Action Nodes
 _(Available since 1.0.0)_
 
