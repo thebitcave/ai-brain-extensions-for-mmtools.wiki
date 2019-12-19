@@ -44,7 +44,7 @@ First of all, let's create the two states:
 
 _Note: each state should have a unique name_
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_002.png|alt=states]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_002.png|alt=states]]
 
 ### Adding Transitions
 
@@ -54,7 +54,7 @@ Each state has a single transition, so we are going to create two and connect th
 2. Click on the _transitions_ output in _Patrol_ state and drag it to the _Input_ element of the transition node
 3. Repeat the first two steps for the _Shooting_ state
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_003.png|alt=empty_graph]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_003.png|alt=empty_graph]]
 
 ### Adding AI Decisions
 
@@ -73,7 +73,7 @@ For the _Shooting_ state:
 2. Let the fields to their default values
 3. Connect the _Output_ element to the _Decision_ input of the shooting state _AI Transition_ node
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_004.png|alt=decisions]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_004.png|alt=decisions]]
 
 ### Adding AI Actions
 
@@ -92,7 +92,7 @@ For the _Shooting_ state:
 2. Check the _Aim At Target_ value
 3. Connect the _Output_ element to the _Actions_input of the _Shooting_ state node
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_005.png|alt=actions]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_005.png|alt=actions]]
 
 ### Connecting Transitions
 
@@ -101,7 +101,7 @@ The last step to complete the brain graph is to connect the transitions _True/Fa
 1. Connect the _True State_ of the patrol _AI Transition_ to the _States in_ input of the _Shooting_ state
 2. Connect the _True State_ of the shooting _AI Transition_ to the _States in_ input of the _Patrol_ state
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_006.png|alt=transition_connections]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_006.png|alt=transition_connections]]
 
 ## Generating the Corgi AI Brain
 
@@ -116,7 +116,7 @@ The _AI Brain Generator_ component adds a static brain structure to your charact
 3. Drag the _RetroSwordsman AIBrain_ we created above in the _AI Brain Graph_ field
 4. Click the _Generate_ button and you will get the full working Corgi AI system for the RetroSwordsman (try comparing it with the original prefab)
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_007.png|alt=ai_brain_generator]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_007.png|alt=ai_brain_generator]]
 
 _Note: once you are happy with your brain, you can safely remove the AI Brain Generator component as it is not used during gameplay_
 
@@ -129,6 +129,6 @@ The _AI Brain Pluggable_ generates all Corgi AI system at runtime from a list of
 3. Drag the _RetroSwordsman AIBrain_ in the _AI Brain Graphs_ field: this is an array of elements, so you can add more than one (one will be chosen randomply at runtime)
 4. Editor _Play_ button and you should see the Corgi AI structure generated
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_008.png|alt=ai_brain_puggable]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_008.png|alt=ai_brain_puggable]]
 
 _Note: the AI Brain Pluggable is an extension of the regular Corgi AI Brain, so you have to keep it in your gameObject_
