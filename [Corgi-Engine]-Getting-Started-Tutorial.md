@@ -14,7 +14,7 @@ To start working with the graph, you'll need to create an AI Brain Graph:
 2. Rename the newly created asset _RetroSwordman AIBrain_ (or anything you deem appropriate)
 3. Double-click on the asset to open the Editor
 
-[[https://github.com/thebitcave/ai-brain-graph-for-corgi-mmtools/blob/docs/doc-images/corgi-engine/tutorial_001.png|alt=empty_graph]]
+[[https://github.com/thebitcave/ai-brain-estensions-for-mmtools/blob/docs/doc-images/corgi-engine/tutorial_001.png|alt=empty_graph]]
 
 ## The RetroSwordsman AI Brain Structure
 
